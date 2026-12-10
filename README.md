@@ -19,7 +19,7 @@ index.html              page skeleton
 assets/js/data.js       ← all your content
 assets/js/main.js       renderer (no need to edit)
 assets/css/style.css    theme (change the accent colour in :root)
-assets/images/          profile.jpg, favicon.svg, projects/<project-id>/ (cover + step screenshots)
+assets/images/          profile.jpg, favicon.svg, projects/<folder>/ (one per project: cover + step screenshots)
 ```
 
 ## Run

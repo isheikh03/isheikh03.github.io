@@ -76,7 +76,7 @@
 
 /* ---------- base ---------- */
 *, *::before, *::after { box-sizing: border-box; }
-html { scroll-behavior: smooth; scroll-padding-top: 96px; -webkit-text-size-adjust: 100%; overflow-x: clip; }
+html { scroll-behavior: smooth; scroll-padding-top: calc(96px + env(safe-area-inset-top)); -webkit-text-size-adjust: 100%; overflow-x: clip; }
 body {
   margin: 0;
   font-family: var(--font);
@@ -329,7 +329,8 @@ kbd { font-family: var(--mono); font-size: 11px; padding: 2px 6px; border-radius
 @keyframes marquee { to { transform: translateX(-50%); } }
 
 /* ---------- sections ---------- */
-.section { padding: clamp(90px, 12vw, 150px) 0 0; }
+/* margin, not padding: nav links then land on the heading, not on empty space above it */
+.section { margin-top: clamp(90px, 12vw, 150px); }
 .section-head { display: flex; align-items: center; gap: 14px; margin-bottom: 30px; font-family: var(--mono); font-size: 12.5px; text-transform: uppercase; letter-spacing: .12em; }
 .section-index { color: var(--accent); }
 .section-kicker { color: var(--text-3); display: flex; align-items: center; gap: 14px; }
@@ -745,8 +746,8 @@ body.no-scroll { overflow: hidden; }
 }
 /* phones */
 @media (max-width: 640px) {
-  html { scroll-padding-top: 80px; }
-  .section { padding-top: 80px; }
+  html { scroll-padding-top: calc(88px + env(safe-area-inset-top)); }
+  .section { margin-top: 80px; }
   .section-head { margin-bottom: 20px; }
   .head-split { margin-bottom: 32px; }
   .section-title { font-size: clamp(1.85rem, 8.4vw, 2.4rem); }

@@ -210,7 +210,7 @@ const PORTFOLIO = {
       title: "Hospital Information System",
       category: "Enterprise / ERP",
       featured: true,
-      thumbnail: "assets/images/projects/hospital-information-system/cover.png",
+      thumbnail: "assets/images/projects/hism/cover.png",
       shortDescription: "A complete, customisable ERP for managing all hospital operations.",
       overview: "Hospital Information System (HIS) is a customisable, comprehensive and integrated system designed to manage all hospital operations.",
       role: "Java Programmer",
@@ -282,6 +282,42 @@ const PORTFOLIO = {
       ],
       links: { live: "https://www.ctrends-software.com/products", details: "", source: "" },
       steps: []
+    },
+    {
+      id: "tomcat-deployment-manager",
+      title: "Tomcat Deployment Manager",
+      category: "DevOps",
+      featured: true,
+      thumbnail: "assets/images/projects/tdm/cover.jpg",
+      shortDescription: "A web app that deploys Java WAR releases to many Tomcat servers, with preflight checks, backups, health verification and rollback.",
+      overview: "Copying WAR files to servers by hand is slow, and mistakes are hard to undo. Tomcat Deployment Manager replaces that with a guided, recorded process for Linux hosts and Apache Tomcat, with no Jenkins, Docker or Kubernetes needed on the target servers. It checks every target before a deployment, backs up the running version, verifies the uploaded file by checksum, and confirms that the application is healthy before calling it a success. If the connection drops midway, the result is marked unknown for an administrator to inspect, never guessed or retried blindly. Automated tests cover deployments and rollbacks against a real PostgreSQL database and an embedded SSH server. Server names, addresses and users in the screenshots have been replaced.",
+      role: "Sole developer",
+      duration: "2026",
+      client: "",
+      tech: ["Java 21", "Spring Boot 4", "Spring Security", "PostgreSQL", "Thymeleaf", "Spring Data JPA", "Flyway", "Apache MINA SSHD", "Bootstrap 5", "Testcontainers"],
+      features: [
+        "Deploys over SSH/SFTP or the Tomcat Manager interface, chosen per instance",
+        "Release library with SHA-256 checksums and Java / Servlet API detection",
+        "Preflight checks with blockers and warnings before anything changes",
+        "One-at-a-time or parallel rollout that starts no new target after a failure",
+        "Automatic backup, checksum-verified upload and atomic file replacement",
+        "Health check after each deployment, and guided rollback to a restore point",
+        "Teams and four roles, from super user to read-only viewer",
+        "Append-only audit log, in-app notifications and optional email",
+        "Server credentials encrypted with AES-256-GCM, and SSH host keys pinned"
+      ],
+      links: { live: "", details: "", source: "https://github.com/isheikh03/tomcat-deployment-manager" },
+      steps: [
+        { title: "Dashboard", image: "assets/images/projects/tdm/cover.jpg", description: "Hosts, Tomcat instances, releases and storage at a glance, with recent deployments and anything that needs attention." },
+        { title: "Linux Hosts & Tomcat Instances", image: "assets/images/projects/tdm/hosts.jpg", description: "Register each server once with its SSH login, by password or private key, and pin its host key. Each Tomcat instance on it then gets its own environment, deployment method and WAR filename." },
+        { title: "Release Library", image: "assets/images/projects/tdm/releases.jpg", description: "Every uploaded WAR is stored once, with its version and SHA-256 checksum. The app inspects the file to find the Java version and Servlet API it needs, and checks them against the target instances." },
+        { title: "Deployment Wizard", image: "assets/images/projects/tdm/wizard.jpg", description: "Choose the release, environment, targets and strategy, then review an exact preview. Nothing changes on any server until that preview is confirmed, and Production needs an extra typed confirmation." },
+        { title: "Track Every Target", image: "assets/images/projects/tdm/deployment.jpg", description: "Each target moves through backup, upload, deploy and health check. Here one release went to three production instances, one at a time. Work runs on the server, so the browser can be closed." },
+        { title: "Step-by-Step Log", image: "assets/images/projects/tdm/log.jpg", description: "The log records each step: the backup, the upload to a temporary file, the checksum match, the atomic swap and the health checks. A target succeeds only after consecutive healthy responses." },
+        { title: "Backups & Rollback", image: "assets/images/projects/tdm/backups.jpg", description: "The running WAR is saved before it is replaced. A rollback checks the restore point's integrity first, restores it, and then verifies that the application is healthy again." },
+        { title: "Health Monitoring", image: "assets/images/projects/tdm/health.jpg", description: "See the health of every application in one place, with the last check, last success and number of failures. Checks can run on a schedule or on demand." },
+        { title: "Teams, Roles & Audit", image: "assets/images/projects/tdm/users.jpg", description: "Teams own their hosts and applications, and operators and viewers see only the instances granted to them. Sign-ins, changes and deployments go to an audit log that the database protects from edits and deletion." }
+      ]
     },
     {
       id: "bongsho-kotha",
