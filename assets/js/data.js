@@ -264,6 +264,40 @@ const PORTFOLIO = {
       ]
     },
     {
+      id: "bongsho-kotha",
+      title: "BongshoKotha (বংশকথা)",
+      category: "Web App",
+      featured: true,
+      thumbnail: "assets/images/projects/bongsho-kotha/cover.jpg",
+      shortDescription: "A bilingual family-history app: family trees, biographies, oral histories and heirlooms, kept by the whole family and linked across marriages.",
+      overview: "BongshoKotha lets any family keep its history across generations. Each family has its own private archive, and relatives look after their own branches. When two families are joined by marriage, their archives connect through one shared profile instead of two copies. The app runs without a custom server: every workflow, from claiming a profile to merging duplicates, is a single batched write from the browser, checked by Firestore security rules. More than 100 automated checks run the real app code against those rules, including attempts to break in. The screenshots show fictional sample families.",
+      role: "",                                  // TODO: e.g. "Designer & Developer"
+      duration: "2026",
+      client: "Personal project",
+      tech: ["React", "TypeScript", "Tailwind CSS", "Firebase Auth", "Cloud Firestore", "Firestore Security Rules", "Firebase Hosting", "Vite"],
+      features: [
+        "Three-generation tree view with parents, spouses and children",
+        "Automatic generation numbers along the father's line",
+        "Duplicate detection across Bangla and English spellings",
+        "Family archives linked by marriage through shared profiles",
+        "Branch ownership, one-time claim codes and invites",
+        "Suggested changes with approve / decline, and an activity log",
+        "Oral histories with voice recording, documents, milestones and heirlooms",
+        "Search by name, place, occupation or generation",
+        "English & Bangla, light & dark themes, desktop & mobile"
+      ],
+      links: { live: "https://bongsho-kotha-bk.web.app", details: "", source: "" },
+      steps: [
+        { title: "Family Tree",            image: "assets/images/projects/bongsho-kotha/cover.jpg",       description: "See parents above, the selected person and spouse in the middle, and children below. Click anyone to move the view to them. The purple line marks a spouse whose profile is shared with another family's archive." },
+        { title: "Start an Archive",       image: "assets/images/projects/bongsho-kotha/landing.jpg",     description: "Sign up with Google or email and become the first person in your family's archive. If a relative has already added you, enter their claim code to take over your profile." },
+        { title: "Add People Only Once",   image: "assets/images/projects/bongsho-kotha/add-person.jpg",  description: "While you type, the app looks for people already on record. Here a name typed in Bangla finds a possible match, ready to link. Matching also uses birth year, birthplace, shared relatives, and NID or birth registration number." },
+        { title: "Stories & Oral Histories", image: "assets/images/projects/bongsho-kotha/stories.jpg",   description: "A timeline of oral histories, documents, milestones and heirlooms, each linked to the people it is about. Record a voice in the browser or attach a file of up to 5 MB." },
+        { title: "Approvals & Duplicates", image: "assets/images/projects/bongsho-kotha/approvals.jpg",   description: "Relatives can suggest changes to profiles they don't manage. The owner compares current and proposed values, then approves or declines. Admins can merge duplicate profiles." },
+        { title: "Bangla & Dark Mode",     image: "assets/images/projects/bongsho-kotha/bangla-dark.jpg", description: "The whole interface switches between English and Bangla, including digits and dates, with light and dark themes." },
+        { title: "On the Phone",           image: "assets/images/projects/bongsho-kotha/mobile.jpg",      description: "The tree, profiles and stories adapt to small screens, so relatives can add to the archive from anywhere." }
+      ]
+    },
+    {
       id: "wallet-history",
       title: "Wallet-History",
       category: "Web App",
