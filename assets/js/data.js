@@ -106,7 +106,7 @@ const PORTFOLIO = {
   skills: [
     { category: "Programming Languages", icon: "code",       items: ["Java", "Python (basic)", "C (basic)", "JavaScript", "TypeScript"] },
     { category: "Frameworks",            icon: "layers",     items: ["Spring", "Spring Boot", "Hibernate", "JPA", "JSF", "Thymeleaf", "Node.js", "JUnit"] },
-    { category: "Web Technologies",      icon: "web",        items: ["Angular", "HTML", "CSS", "jQuery", "Bootstrap", "Ajax", "JSON", "RESTful API", "D3", "XML"] },
+    { category: "Web Technologies",      icon: "web",        items: ["Angular", "React", "HTML", "CSS", "jQuery", "Bootstrap", "Material UI", "Tailwind CSS", "Ajax", "JSON", "RESTful API", "D3", "XML", "Cloudflare Workers"] },
     { category: "Database",              icon: "database",   items: ["Oracle", "PostgreSQL", "MySQL", "SQLite", "NoSQL", "Firebase Firestore"] },
     { category: "Reporting & Build",     icon: "description",items: ["Jasper Reports", "Maven", "Tomcat", "UML"] },
     { category: "Mobile & Tools",        icon: "smartphone", items: ["Android", "Flutter", "Git", "GitHub", "GitLab", "Linux"] }
@@ -126,7 +126,7 @@ const PORTFOLIO = {
       achievements: [],                          // TODO: add your recent achievements
     },
     {
-      role: "Software Development",
+      role: "Analyst – Software Development",
       company: "Innoweb Limited, Expo Group",
       companyUrl: "",
       location: "Tejgaon, Dhaka",
@@ -176,7 +176,7 @@ const PORTFOLIO = {
    * steps    : shown in the details modal as an image slider + stepper.
    *            Each step = { title, image, description }
    *            If a step has no image, the project thumbnail is used.
-   *            TODO: add real screenshots per step (e.g. assets/images/projects/sol/step-1.png)
+   *            TODO: add real screenshots per step (e.g. assets/images/projects/shipment-online/step-1.png)
    * ------------------------------------------------------------------- */
   projects: [
     {
@@ -184,7 +184,7 @@ const PORTFOLIO = {
       title: "Shipment Online (SOL)",
       category: "Enterprise / ERP",
       featured: true,
-      thumbnail: "assets/images/projects/shipment-online.png",
+      thumbnail: "assets/images/projects/shipment-online/cover.png",
       shortDescription: "A web application that automates the freight-forwarding business, from order management to costing and partner collaboration.",
       overview: "Freight forwarders serve customers across trade lanes, modes and industries, where accurate, timely documentation is critical and margins are easily eroded by manual mistakes. Shipment Online gives them a platform to collaborate across partners and grow into new trade lanes and modes. It delivers flexible, agile order management with fine-grained costing.",
       role: "Analyst → Senior Software Engineer",
@@ -210,7 +210,7 @@ const PORTFOLIO = {
       title: "Hospital Information System",
       category: "Enterprise / ERP",
       featured: true,
-      thumbnail: "assets/images/projects/hospital-information-system.png",
+      thumbnail: "assets/images/projects/hospital-information-system/cover.png",
       shortDescription: "A complete, customisable ERP for managing all hospital operations.",
       overview: "Hospital Information System (HIS) is a customisable, comprehensive and integrated system designed to manage all hospital operations.",
       role: "Java Programmer",
@@ -264,6 +264,26 @@ const PORTFOLIO = {
       ]
     },
     {
+      id: "ctrends-ebs",
+      title: "CTrends EBS",
+      category: "Enterprise / ERP",
+      featured: true,
+      thumbnail: "assets/images/projects/ctrends-ebs/cover.jpg",
+      shortDescription: "CTrends Enterprise Business Solution, an ERP product of CTrends Software & Services Ltd.",
+      overview: "I worked as a programmer on CTrends EBS, the ERP product of CTrends Software and Services Ltd. My work covered requirement analysis, UI/UX mock-ups, back-end programming and database scripting.",
+      role: "Java Programmer",
+      duration: "2017 – 2019",
+      client: "CTrends Software & Services Ltd.",
+      tech: ["Java", "Oracle"],                  // TODO: verify
+      features: [
+        "ERP modules for enterprise business",
+        "Client-driven requirements & prototypes",
+        "Modern UI with database-backed back-end"
+      ],
+      links: { live: "https://www.ctrends-software.com/products", details: "", source: "" },
+      steps: []
+    },
+    {
       id: "bongsho-kotha",
       title: "BongshoKotha (বংশকথা)",
       category: "Web App",
@@ -303,31 +323,36 @@ const PORTFOLIO = {
       category: "Web App",
       featured: true,
       thumbnail: "assets/images/projects/wallet-history/cover.jpg",
-      shortDescription: "An offline-first personal accounting app that tracks income, expenses, payables and receivables, installable as a PWA.",
-      overview: "Wallet-History is personal accounting, simplified. It records credit and debit transactions by custom record type, tracks money you owe and are owed with full payment history, and shows period-based dashboards. It works offline and syncs automatically when you're back online. It also supports English and Bangla, Taka and Dollar, and light and dark themes.",
+      shortDescription: "An offline-first personal accounting app for income, expenses, payables and receivables, in English and Bangla, installable as a PWA.",
+      overview: "Wallet-History keeps everyday money records in one place. Users log credit and debit transactions under their own record types, then see the balance, charts and a day-by-day list for any period. Money owed and money lent are tracked per person, with every part payment kept in a history. It also has to-do lists, birthday reminders, and a book of cards and accounts. The app keeps working without a connection: new records appear at once and sync when the device is back online. The screenshots show a demo account with fictional data.",
       role: "",                                  // TODO: e.g. "Designer & Developer"
       duration: "",
       client: "Personal project",
       tech: ["React", "Material UI", "Firebase Auth", "Cloud Firestore", "i18next", "PWA", "Vite"],
       features: [
-        "Credit / debit dashboard with charts and trends",
-        "Payable & receivable tracking with payment history",
-        "Custom record types (Food, Transport, Salary…)",
-        "Offline-first with automatic cloud sync",
-        "Birthday reminders & to-do lists",
-        "Card holder and bank / MFS account book",
-        "English & Bangla, BDT & USD, light & dark themes",
+        "Dashboard with credit, debit, balance, payable and receivable totals",
+        "Charts for credit vs debit, spending by record type and trend over time",
+        "Views for this month, last month, this year or a custom date range",
+        "Payables and receivables with part payments, history and progress",
+        "Custom record types (Groceries, Transport, Salary…)",
+        "Offline entry with automatic sync and a live sync status",
+        "To-do lists and birthday reminders with countdowns",
+        "Card holder, and bank / mobile-banking account book",
+        "English & Bangla, ৳ or $ display, light & dark themes",
         "Installable PWA for mobile and desktop"
       ],
       links: { live: "https://wallet-history-a2z.web.app/login", details: "", source: "" },
       steps: [
-        { title: "Log In",                 image: "assets/images/projects/wallet-history/login.jpg",    description: "A clean, mobile-first login. Each user's data is private to their own account." },
-        { title: "Create Account",         image: "assets/images/projects/wallet-history/register.jpg", description: "Sign up with an email and password (6–8 letters or numbers), with inline validation." },
-        { title: "Dashboard",              image: "", description: "See credit, debit and balance for this month, last month, this year or a custom date range, with credit-vs-debit charts and debit by record type." },
-        { title: "Transactions",           image: "", description: "Add credit or debit transactions under your own record types, with a date, amount and note." },
-        { title: "Payable & Receivable",   image: "", description: "Track what you owe and what you're owed per person. Add partial payments and see the remaining balance and full history." },
-        { title: "Personal Organiser",     image: "", description: "Birthday reminders with countdowns, to-do lists, and a secure book of cards and bank / MFS accounts." },
-        { title: "Offline & Settings",     image: "", description: "Keep working offline and changes sync once you're back online. Switch language, currency and theme." }
+        { title: "Create an Account", image: "assets/images/projects/wallet-history/register.jpg", description: "Sign up with an email and password and go straight to the dashboard. Records are stored under each user's own account." },
+        { title: "Dashboard", image: "assets/images/projects/wallet-history/dashboard.jpg", description: "See credit, debit and balance for the chosen period, plus what is still payable and receivable. Switch between this month, last month, this year or a custom date range." },
+        { title: "Spending Charts", image: "assets/images/projects/wallet-history/charts.jpg", description: "A breakdown by record type shows where the money went, with the amount and share of each. Below it, a trend chart compares credit and debit day by day." },
+        { title: "Add a Transaction", image: "assets/images/projects/wallet-history/add-transaction.jpg", description: "Tap + and choose credit or debit, then enter the amount, date, record type and an optional note. A missing record type can be added from the same form." },
+        { title: "Daily Transactions", image: "assets/images/projects/wallet-history/transactions.jpg", description: "Switch from charts to a list grouped by day. Each day shows its credit, debit and net result, and expands to show the individual records." },
+        { title: "Payable & Receivable", image: "assets/images/projects/wallet-history/payable.jpg", description: "Track what you owe and what you are owed, person by person. Record part payments as they happen; the remaining balance, history and overall progress update automatically." },
+        { title: "Birthdays & To-Do", image: "assets/images/projects/wallet-history/organiser.jpg", description: "Birthdays are sorted by the days left, with age and relationship, and a reminder appears on the day. To-do lists show open tasks first and keep completed ones folded away." },
+        { title: "Cards & Accounts", image: "assets/images/projects/wallet-history/cards-accounts.jpg", description: "Keep card and account details to hand. Card numbers are masked on screen until revealed, and bank account details can be copied or shared in one tap." },
+        { title: "Works Offline", image: "assets/images/projects/wallet-history/offline.jpg", description: "The badge at the top shows the connection state. The bus fare here was added with no connection: it appeared in the totals at once, then synced when the connection returned." },
+        { title: "Bangla & Dark Mode", image: "assets/images/projects/wallet-history/bangla-dark.jpg", description: "Settings switch the language between English and Bangla, the theme between system, light and dark, and the currency symbol between ৳ and $. The layout adapts to desktop and phone." }
       ]
     },
     {
@@ -364,31 +389,11 @@ const PORTFOLIO = {
       ]
     },
     {
-      id: "ctrends-ebs",
-      title: "CTrends EBS",
-      category: "Enterprise / ERP",
-      featured: false,
-      thumbnail: "assets/images/projects/ctrends-ebs.jpg",
-      shortDescription: "CTrends Enterprise Business Solution, an ERP product of CTrends Software & Services Ltd.",
-      overview: "I worked as a programmer on CTrends EBS, the ERP product of CTrends Software and Services Ltd. My work covered requirement analysis, UI/UX mock-ups, back-end programming and database scripting.",
-      role: "Java Programmer",
-      duration: "2017 – 2019",
-      client: "CTrends Software & Services Ltd.",
-      tech: ["Java", "Oracle"],                  // TODO: verify
-      features: [
-        "ERP modules for enterprise business",
-        "Client-driven requirements & prototypes",
-        "Modern UI with database-backed back-end"
-      ],
-      links: { live: "https://www.ctrends-software.com/products", details: "", source: "" },
-      steps: []
-    },
-    {
       id: "madrasa-fees",
       title: "Madrasa Fees",
       category: "Web App",
       featured: false,
-      thumbnail: "assets/images/projects/madrasa-fees.png",
+      thumbnail: "assets/images/projects/madrasa-fees/cover.png",
       shortDescription: "A madrasa student management system for admission, attendance, fees and reporting.",
       overview: "An online platform for managing madrasa activities, such as online admission, student attendance, student fees, email notifications and reporting.",
       role: "",                                  // TODO
@@ -414,7 +419,7 @@ const PORTFOLIO = {
       title: "IO Chat",
       category: "Web App",
       featured: false,
-      thumbnail: "assets/images/projects/io-chat.png",
+      thumbnail: "assets/images/projects/io-chat/cover.png",
       shortDescription: "A social chat application to connect with friends and family.",
       overview: "Three friends and I built a chat application called IO Chat. It uses Firebase Firestore and Node.js, is styled with Bootstrap 4, and runs on GitHub Pages.",
       role: "Co-creator (team of 3)",
@@ -433,7 +438,7 @@ const PORTFOLIO = {
       title: "Advertisement System",
       category: "Web App",
       featured: false,
-      thumbnail: "assets/images/projects/advertisement-system.svg",   // TODO: screenshot
+      thumbnail: "assets/images/projects/advertisement-system/cover.svg",   // TODO: screenshot
       shortDescription: "An online advertisement web application built with Java and Spring.",
       overview: "An online advertisement web application, built as a course group project with Java, the Spring Framework, Hibernate, MySQL and other web technologies.",
       role: "Course group project",
@@ -442,52 +447,6 @@ const PORTFOLIO = {
       tech: ["Java", "Spring", "Hibernate", "MySQL"],
       features: [],
       links: { live: "", details: "", source: "https://github.com/isheikh03/Advertisement_System" },
-      steps: []
-    },
-    {
-      id: "tour-mate",
-      title: "Tour Mate",
-      category: "Android App",
-      featured: false,
-      thumbnail: "assets/images/projects/tour-mate.svg",              // TODO: screenshot
-      shortDescription: "A tour management app for travel teams, with events, expenses, weather and maps.",
-      overview: "A tour management app for tour teams, with events, moment sharing, financial calculations, weather reports, nearby locations on Google Maps, team messaging and more.",
-      role: "",
-      duration: "",
-      client: "",
-      tech: ["Android", "Java", "Google Maps"],
-      features: [
-        "Tour events & moment sharing",
-        "Team financial calculation",
-        "Weather report",
-        "Nearby locations on Google Maps",
-        "Team messaging"
-      ],
-      links: { live: "", details: "", source: "" },
-      steps: [
-        { title: "Events & Moments", image: "", description: "Create tour events and share moments with the team." },
-        { title: "Expenses",         image: "", description: "Track and split the team's tour expenses." },
-        { title: "Weather & Map",    image: "", description: "Weather reports and nearby places on Google Maps." },
-        { title: "Team Messaging",   image: "", description: "Keep the whole team connected during the tour." }
-      ]
-    },
-    {
-      id: "mem-app",
-      title: "MEM: Marketing Executive Monitoring",
-      category: "Android App",
-      featured: false,
-      thumbnail: "assets/images/projects/mem-app.svg",                // TODO: screenshot
-      shortDescription: "An Android app for SP Trading House that monitors marketing executives' tasks and reports.",
-      overview: "A marketing executive monitoring app for SP Trading House. Among other features, it makes it easy to submit tasks and view reports.",
-      role: "",
-      duration: "",
-      client: "SP Trading House",
-      tech: ["Android", "Java"],
-      features: [
-        "Task submission",
-        "Report viewing"
-      ],
-      links: { live: "", details: "", source: "" },
       steps: []
     }
   ],
