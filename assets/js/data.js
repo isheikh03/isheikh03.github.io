@@ -330,7 +330,7 @@ const PORTFOLIO = {
       role: "",                                  // TODO: e.g. "Designer & Developer"
       duration: "2026",
       client: "Personal project",
-      tech: ["React", "TypeScript", "Tailwind CSS", "Firebase Auth", "Cloud Firestore", "Firestore Security Rules", "Firebase Hosting", "Vite"],
+      tech: ["React", "TypeScript", "Tailwind CSS", "Firebase Auth", "Cloud Firestore", "Firestore Security Rules", "Firebase Hosting", "PWA", "Vite"],
       features: [
         "Three-generation tree view with parents, spouses and children",
         "Automatic generation numbers along the father's line",
@@ -340,7 +340,8 @@ const PORTFOLIO = {
         "Suggested changes with approve / decline, and an activity log",
         "Oral histories with voice recording, documents, milestones and heirlooms",
         "Search by name, place, occupation or generation",
-        "English & Bangla, light & dark themes, desktop & mobile"
+        "English & Bangla, light & dark themes, desktop & mobile",
+        "Installable app (PWA) that opens offline"
       ],
       links: { live: "https://bongsho-kotha-bk.web.app", details: "", source: "" },
       steps: [
@@ -350,7 +351,7 @@ const PORTFOLIO = {
         { title: "Stories & Oral Histories", image: "assets/images/projects/bongsho-kotha/stories.jpg",   description: "A timeline of oral histories, documents, milestones and heirlooms, each linked to the people it is about. Record a voice in the browser or attach a file of up to 5 MB." },
         { title: "Approvals & Duplicates", image: "assets/images/projects/bongsho-kotha/approvals.jpg",   description: "Relatives can suggest changes to profiles they don't manage. The owner compares current and proposed values, then approves or declines. Admins can merge duplicate profiles." },
         { title: "Bangla & Dark Mode",     image: "assets/images/projects/bongsho-kotha/bangla-dark.jpg", description: "The whole interface switches between English and Bangla, including digits and dates, with light and dark themes." },
-        { title: "On the Phone",           image: "assets/images/projects/bongsho-kotha/mobile.jpg",      description: "The tree, profiles and stories adapt to small screens, so relatives can add to the archive from anywhere." }
+        { title: "On the Phone",           image: "assets/images/projects/bongsho-kotha/mobile.jpg",      description: "The tree, profiles and stories adapt to small screens, so relatives can add to the archive from anywhere. Members can install it on their home screen like any other app." }
       ]
     },
     {
