@@ -330,28 +330,39 @@ const PORTFOLIO = {
       role: "",                                  // TODO: e.g. "Designer & Developer"
       duration: "2026",
       client: "Personal project",
-      tech: ["React", "TypeScript", "Tailwind CSS", "Firebase Auth", "Cloud Firestore", "Firestore Security Rules", "Firebase Hosting", "PWA", "Vite"],
+      tech: ["React", "TypeScript", "Tailwind CSS", "Firebase Auth", "Cloud Firestore", "Firestore Security Rules", "Firebase Hosting", "Leaflet", "PWA", "Vite"],
       features: [
-        "Three-generation tree view with parents, spouses and children",
+        "Family tree in three views: three generations, all ancestors, all descendants",
         "Automatic generation numbers along the father's line",
+        "Printable tree posters from A4 to A2",
+        "How are we related? Relationship words in Bangla and English (চাচা, ফুপু, খালা, মামা…)",
+        "Family calendar of birthdays, anniversaries and remembrance days, with Bangla and Hijri dates",
+        "Family timeline beside Bangladesh's history, a map of birthplaces and moves, and family facts",
         "Duplicate detection across Bangla and English spellings",
         "Family archives linked by marriage through shared profiles",
         "Branch ownership, one-time claim codes and invites",
         "Suggested changes with approve / decline, and an activity log",
-        "Oral histories with voice recording, documents, milestones and heirlooms",
+        "Oral histories with voice recording, story prompts and an interview-an-elder guide",
+        "GEDCOM import and export, and a JSON backup",
+        "Read-only share links for relatives without an account",
         "Search by name, place, occupation or generation",
         "English & Bangla, light & dark themes, desktop & mobile",
         "Installable app (PWA) that opens offline"
       ],
       links: { live: "https://bongsho-kotha-bk.web.app", details: "", source: "" },
       steps: [
-        { title: "Family Tree",            image: "assets/images/projects/bongsho-kotha/cover.jpg",       description: "See parents above, the selected person and spouse in the middle, and children below. Click anyone to move the view to them. Each photo carries a small gender badge, and the purple line marks a spouse whose profile is shared with another family's archive." },
+        { title: "Family Tree",            image: "assets/images/projects/bongsho-kotha/cover.jpg",       description: "See parents above, the selected person and spouse in the middle, and children below. Click anyone to move the view to them. Each photo carries a small gender badge, the purple line marks a spouse whose profile is shared with another family's archive, and a strip above the tree shows birthdays coming up this week." },
         { title: "Start an Archive",       image: "assets/images/projects/bongsho-kotha/landing.jpg",     description: "Sign up with Google or email and become the first person in your family's archive. If a relative has already added you, enter their claim code to take over your profile." },
         { title: "Add People Only Once",   image: "assets/images/projects/bongsho-kotha/add-person.jpg",  description: "While you type, the app looks for people already on record. Here a name typed in Bangla finds a possible match, ready to link. Matching also uses birth year, birthplace, shared relatives, and NID or birth registration number." },
-        { title: "Stories & Oral Histories", image: "assets/images/projects/bongsho-kotha/stories.jpg",   description: "A timeline of oral histories, documents, milestones and heirlooms, each linked to the people it is about. Record a voice in the browser or attach a file of up to 5 MB." },
+        { title: "How Are We Related?",    image: "assets/images/projects/bongsho-kotha/relation.jpg",    description: "Pick any two people to see the relationship word families actually use, in English and Bangla, and the chain of links between them. Families can choose চাচা/ফুপু or কাকা/পিসি words." },
+        { title: "Ancestors & Descendants", image: "assets/images/projects/bongsho-kotha/descendants.jpg", description: "Switch the tree to show everyone descended from one person, or all of someone's ancestors. Branches open and close, and any chart prints as a poster from A4 to A2." },
+        { title: "Family Calendar",        image: "assets/images/projects/bongsho-kotha/calendar.jpg",    description: "Birthdays, wedding anniversaries and remembrance days for the year ahead, with each date also shown in the Bangla and Hijri calendars. Add them all to a phone calendar in one step." },
+        { title: "Family Map",             image: "assets/images/projects/bongsho-kotha/map.jpg",         description: "Where the family was born, where they live now, and how they moved, drawn from the places on each profile. The Explore tab also has a family timeline beside Bangladesh's history, family facts and an activity feed." },
+        { title: "Stories & Oral Histories", image: "assets/images/projects/bongsho-kotha/stories.jpg",   description: "A timeline of oral histories, documents, milestones and heirlooms, each linked to the people it is about. The app suggests elders to interview and questions to ask, and records their voice in the browser." },
         { title: "Approvals & Duplicates", image: "assets/images/projects/bongsho-kotha/approvals.jpg",   description: "Relatives can suggest changes to profiles they don't manage. The owner compares current and proposed values, then approves or declines. Admins can merge duplicate profiles." },
+        { title: "Share a Read-Only Link", image: "assets/images/projects/bongsho-kotha/share.jpg",       description: "Admins can send relatives without an account a link to view the tree. ID numbers, contacts, photos and stories are never included, and living people show only their names unless the admin chooses otherwise." },
         { title: "Bangla & Dark Mode",     image: "assets/images/projects/bongsho-kotha/bangla-dark.jpg", description: "The whole interface switches between English and Bangla, including digits and dates, with light and dark themes." },
-        { title: "On the Phone",           image: "assets/images/projects/bongsho-kotha/mobile.jpg",      description: "The tree, profiles and stories adapt to small screens, so relatives can add to the archive from anywhere. Members can install it on their home screen like any other app." }
+        { title: "On the Phone",           image: "assets/images/projects/bongsho-kotha/mobile.jpg",      description: "The tree, calendar and stories adapt to small screens, so relatives can add to the archive from anywhere. Members can install it on their home screen like any other app." }
       ]
     },
     {
