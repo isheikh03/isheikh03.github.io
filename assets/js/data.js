@@ -531,7 +531,7 @@ const PORTFOLIO = {
      note  -> small extra line (e.g. "21 challenges solved") */
   certifications: [
     { name: "Mastering DevOps: From Fundamentals to Advanced Practices", issuer: "Ostad", year: "", credentialId: "C40507", url: "https://ostad.app/share/certificate/c40507-ibrahim-sheikh" },   // TODO: add year
-    { name: "Oracle Certified Professional, Java SE 6 Programmer", issuer: "Oracle University", year: "2017", credentialId: "OC1713195", url: "" },
+    { name: "Oracle Certified Professional, Java SE 6 Programmer", issuer: "Oracle University", year: "2017", credentialId: "OC1713195", url: "https://www.credly.com/badges/ce9f6d09-6be1-438a-b2b8-1185343aced5/public_url" },
     { name: "Java Badge", issuer: "HackerRank", year: "", stars: 4, note: "21 Java challenges solved", url: "https://www.hackerrank.com/profile/isheikh03" },
     { name: "Mobile Application Development – Android", issuer: "BASIS Institute of Technology & Management (BITM)", year: "2018", url: "" }
   ],
