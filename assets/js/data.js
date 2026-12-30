@@ -360,6 +360,42 @@ const PORTFOLIO = {
       ]
     },
     {
+      id: "opendesk",
+      title: "OpenDesk",
+      category: "Desktop App",
+      featured: true,
+      thumbnail: "assets/images/projects/opendesk/cover.jpg",
+      shortDescription: "See and control another computer on your own network, with chat and file copying built in. For Linux and Windows, with no server, account or internet connection.",
+      overview: "OpenDesk is a remote desktop app in the style of AnyDesk, made for computers on the same network. You type the ID and passcode shown on the other computer, its owner presses Accept, and you see its screen and use its mouse and keyboard. The two computers talk directly to each other, so nothing passes through a server. The passcode itself is never sent, everything is encrypted, and nothing is shared before the owner accepts. The owner also chooses whether to allow control, copy and paste, and access to files. OpenDesk is written in Rust, with separate screen capture and input code for Wayland, X11 and Windows behind common interfaces, and more than 300 automated tests. The project also has command-line tools that stream over WebRTC. The screenshots show example data.",
+      role: "Sole developer",
+      duration: "2026",
+      client: "Personal project",
+      tech: ["Rust", "egui", "wgpu", "winit", "H.264 (OpenH264)", "PipeWire", "Wayland / X11", "Windows DXGI", "WebRTC", "SPAKE2", "ChaCha20-Poly1305", "Tokio"],
+      features: [
+        "Live screen with mouse and keyboard control, between Linux and Windows in either direction",
+        "Connection by ID and passcode, with no IP addresses to look up",
+        "Accept prompt on the shared computer, which declines by itself after 60 seconds",
+        "Separate choices for control, copy and paste, and file access",
+        "Encrypted sessions, with a passcode that is never sent and changes after every session",
+        "Growing pauses after repeated wrong passcodes",
+        "File manager with both computers' folders side by side, and drag and drop",
+        "File copies that never replace an existing file",
+        "Text chat that isn't saved anywhere",
+        "Shared clipboard for text",
+        "Recent connections with names of your choice",
+        "Packaged as a .deb for Linux and a single .exe for Windows that needs no installation"
+      ],
+      links: { live: "", details: "", source: "https://github.com/isheikh03/OpenDesk" },
+      steps: [
+        { title: "Control Another Computer", image: "assets/images/projects/opendesk/cover.jpg", description: "The other computer's screen fills the window, and your mouse and keyboard work on it. The toolbar shows that the session is encrypted and how long it has lasted, and has chat, files and full screen." },
+        { title: "ID & Passcode", image: "assets/images/projects/opendesk/home.jpg", description: "Each computer shows its own ID and passcode on the left. To connect, enter the ones from the other computer on the right. The ID stays the same, and the passcode changes after every session. Computers you connected to before are listed below." },
+        { title: "The Owner Decides", image: "assets/images/projects/opendesk/accept.jpg", description: "Even with the right passcode, nothing is shared until someone at the computer presses Accept. They can allow viewing only, or turn off copy and paste or file access." },
+        { title: "Chat During a Session", image: "assets/images/projects/opendesk/chat.jpg", description: "Both people can write to each other next to the shared screen. While you type a message, your keys stay on your computer. The conversation ends with the session and isn't saved." },
+        { title: "Copy Files Both Ways", image: "assets/images/projects/opendesk/files.jpg", description: "The folders of both computers appear side by side. Select files or whole folders and copy them with the button or by dragging. Each copy shows its progress on one line and can be cancelled, and existing files are never replaced." },
+        { title: "On the Shared Computer", image: "assets/images/projects/opendesk/sharing.jpg", description: "A red bar says who is connected and what they can do, with a Disconnect button. Files sent to this computer wait until someone here saves or declines them." }
+      ]
+    },
+    {
       id: "bongsho-kotha",
       title: "BongshoKotha (বংশকথা)",
       category: "Web App",
