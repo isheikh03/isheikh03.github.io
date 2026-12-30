@@ -364,7 +364,7 @@ const PORTFOLIO = {
       title: "OpenDesk",
       category: "Desktop App",
       featured: true,
-      thumbnail: "assets/images/projects/opendesk/cover.jpg",
+      thumbnail: "assets/images/projects/opendesk/overview.jpg",
       shortDescription: "See and control another computer on your own network, with chat and file copying built in. For Linux and Windows, with no server, account or internet connection.",
       overview: "OpenDesk is a remote desktop app in the style of AnyDesk, made for computers on the same network. You type the ID and passcode shown on the other computer, its owner presses Accept, and you see its screen and use its mouse and keyboard. The two computers talk directly to each other, so nothing passes through a server. The passcode itself is never sent, everything is encrypted, and nothing is shared before the owner accepts. The owner also chooses whether to allow control, copy and paste, and access to files. OpenDesk is written in Rust, with separate screen capture and input code for Wayland, X11 and Windows behind common interfaces, and more than 300 automated tests. The project also has command-line tools that stream over WebRTC. The screenshots show example data.",
       role: "Sole developer",
