@@ -323,6 +323,43 @@ const PORTFOLIO = {
       ]
     },
     {
+      id: "univpn",
+      title: "UniVPN",
+      category: "Desktop App",
+      featured: true,
+      thumbnail: "assets/images/projects/univpn/cover.jpg",
+      shortDescription: "One desktop app for all your VPNs: OpenVPN, WireGuard, IKEv2, FortiGate, AnyConnect, SSH tunnels and more. For Linux, with early versions for Windows and macOS.",
+      overview: "People who work with several offices or clients often need a different VPN program for each one. UniVPN keeps all of these connections in one place and switches between them with one click. It doesn't invent its own encryption: it drives proven VPN programs and the operating system, and shows Connected only after they confirm it. Passwords and keys stay in the system's own credential store, and the app itself runs without administrator rights. Linux is the complete version, with packages tested on eight distributions. Windows is an early version, and macOS a first one with fewer VPN types. The code is split into modules, so each system and VPN type has its own part, backed by a suite of more than 300 automated tests. Installers for all three systems are on GitHub. The screenshots show example data.",
+      role: "Sole developer",
+      duration: "2026",
+      client: "Personal project",
+      tech: ["Kotlin", "Compose Multiplatform", "Java 25", "Coroutines", "Material 3", "Koin", "SQLite", "Flyway", "NetworkManager / D-Bus", "Gradle", "JUnit", "Docker"],
+      features: [
+        "OpenVPN, WireGuard, IKEv2, IPsec, L2TP, SSTP, Cisco AnyConnect and Fortinet SSL VPN on Linux",
+        "SSH tunnels, SOCKS5, HTTP and HTTPS proxies, and Shadowsocks",
+        "Import of .ovpn and WireGuard .conf files",
+        "Search, favorites and groups, and switching between VPNs with one click",
+        "Export and import of selected profiles, encrypted with a password you choose",
+        "Kill switch on Linux that holds even if the app crashes, for every VPN type except SSTP",
+        "Split tunneling by network, own DNS servers and IPv6 blocking for each profile",
+        "Passwords and keys in the system's credential store, never in the database",
+        "Built-in setup guides for Sophos, FortiClient, Cisco, AWS, pfSense and others",
+        "Diagnostics, live traffic counters and a history with the steps of each connection",
+        "Packages for Linux (.deb, .rpm, AppImage), Windows (.exe, .msi) and macOS, with Java included",
+        "Light and dark themes, tray icon and notifications"
+      ],
+      links: { live: "", details: "", source: "https://github.com/isheikh03/UniVPN" },
+      steps: [
+        { title: "Dashboard", image: "assets/images/projects/univpn/cover.jpg", description: "One large button connects or disconnects. Next to it are all saved VPNs, and Switch moves to another one in a single click. The page also shows whether internet traffic really goes through the VPN, and how much was transferred." },
+        { title: "VPN Profiles", image: "assets/images/projects/univpn/profiles.jpg", description: "Every connection is a profile, whatever its type. Search them, mark favorites, sort them into groups, or duplicate one as a starting point. Each profile has its own choices for traffic, IPv6 and what happens if the VPN drops." },
+        { title: "Setup Guides", image: "assets/images/projects/univpn/guide.jpg", description: "Users rarely know which VPN type they have, so the guide starts with what they were given: a file, a FortiClient instruction or a shared key. It then leads to the right steps." },
+        { title: "Step by Step, with an Example", image: "assets/images/projects/univpn/forticlient.jpg", description: "Each guide lists what you need, then the steps, then an example with every field filled in. A button opens the form for that VPN type." },
+        { title: "Move to Another Computer", image: "assets/images/projects/univpn/export.jpg", description: "Export all or selected profiles to one file. If passwords and keys go along, the file is encrypted with a password you choose, and only that password opens it." },
+        { title: "Diagnostics", image: "assets/images/projects/univpn/diagnostics.jpg", description: "Checks what the system has and what is missing for each VPN type, and shows which way internet traffic takes. The report can be copied for support." },
+        { title: "Dark Mode", image: "assets/images/projects/univpn/dark.jpg", description: "The whole app has a light and a dark theme, and can follow the setting of the system." }
+      ]
+    },
+    {
       id: "bongsho-kotha",
       title: "BongshoKotha (বংশকথা)",
       category: "Web App",
