@@ -380,7 +380,7 @@
     return out;
   }
   const browserBar = (p) => {
-    const h = host(p.links && p.links.live);
+    const h = host(p.links && (p.links.live || p.links.source));
     return `<div class="browser-bar"><span class="dots"><i></i><i></i><i></i></span>
       <span class="url">${icon(h ? "lock" : "shield_lock")}${esc(h || "internal · enterprise")}</span></div>`;
   };
